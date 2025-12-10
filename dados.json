@@ -1,0 +1,12 @@
+{
+  "provider": "https://www.exchangerate-api.com",
+  "base": "BRL",
+  "date": "2025-12-07",
+  "rates": {
+    "BRL": 1,
+    "USD": 0.188,
+    "EUR": 0.162
+  },
+  "time_last_updated": 1765065601,
+  "terms": "https://www.exchangerate-api.com/terms"
+}
